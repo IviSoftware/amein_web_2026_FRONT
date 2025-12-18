@@ -1,6 +1,6 @@
 {
     "branches": ["staging"],
-    "repositoryUrl": "https://github.com/Integra-Meetings/mailing_api",
+    "repositoryUrl": "https://github.com/IviSoftware/amein_web_2026_FRONT",
     "tagFormat": "v${version}",
     "plugins": [
       "@semantic-release/commit-analyzer",
